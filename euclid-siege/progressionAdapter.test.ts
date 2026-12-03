@@ -9,7 +9,7 @@ import {
 const updateBestScore = vi.fn<[string, number], boolean>()
 const awardXp = vi.fn<[number], void>()
 
-vi.mock('../../progression/progressionStore', () => ({
+vi.mock('../../../../progression/progressionStore', () => ({
   useProgressionStore: {
     getState: () => ({ updateBestScore, awardXp }),
   },
