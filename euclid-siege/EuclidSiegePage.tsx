@@ -11,7 +11,7 @@ import { createMusicDirector, startMusicOnFirstGesture } from '../../audio/proce
 import { EUCLID_SIEGE_TRACK } from '../../audio/tracks'
 import { useAudioResource } from '../../audio/useAudioResource'
 import GameIntro from '../../ui/GameIntro'
-import EuclidSiegeTutorial from './EuclidSiegeTutorialView'
+import EuclidSiegeTutorial from './EuclidSiegeTutorial'
 import type { EuclidTutorialStep } from './euclidSiegeTutorialCopy'
 import EuclidSiegeHud, { type SiegeMoveDirection } from './EuclidSiegeHud'
 import EuclidSiegeScene, {
