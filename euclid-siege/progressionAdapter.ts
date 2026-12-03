@@ -1,4 +1,4 @@
-import { useProgressionStore } from '../../progression/progressionStore'
+import { useProgressionStore } from '../../../../progression/progressionStore'
 
 export type EuclidSiegeOutcome = 'victory' | 'defeat'
 
